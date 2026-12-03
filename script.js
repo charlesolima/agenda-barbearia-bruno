@@ -150,7 +150,9 @@ aplicarMascaraTelefone(telefoneMensalista);
 
 function gerarHorarios() {
     const periodos = [
-        { inicio: 8 * 60, fim: 11 * 60 + 30 },
+        { inicio: 7 * 60, fim: 11 * 60 + 30 },
+        { inicio: 12 * 60, fim: 12 * 60 },
+        { inicio: 13 * 60, fim: 13 * 60 + 30 },
         { inicio: 14 * 60, fim: 20 * 60 }
     ];
 
